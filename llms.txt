@@ -1,0 +1,57 @@
+# The Merkle Echo
+
+> The Merkle Echo is Book One of The Retrocausal Ledger, a hard-science techno-thriller novel by Hobie Cunningham. A debt-ridden Chicago RF engineer discovers how to send a single 140-byte email backward into April 2011 to tell his younger self to buy and hold Bitcoin, and the rewritten SHA-256 hash chain trips a clandestine forensic watchtower hunting anyone who edits the past.
+
+## Book metadata
+
+- Title: The Merkle Echo
+- Series: The Retrocausal Ledger, Book One
+- Next in series: Book Two, The Fork War
+- Author: Hobie Cunningham
+- Publisher: Published by Hobie Cunningham
+- Edition: First Edition, 2027
+- Language: English
+- Genre: Hard science fiction, techno-thriller, time-travel thriller
+- BISAC: FIC031080 Fiction / Thrillers / Technological; FIC028030 Fiction / Science Fiction / Hard Science Fiction; FIC028080 Fiction / Science Fiction / Time Travel
+- Length: approximately 63,500 words, 15 chapters
+- Ebook format: EPUB 3.0
+- Price: $5.99 USD (ebook)
+- Tagline: History leaves a hash.
+
+## Synopsis
+
+Everyone who heard about Bitcoin in 2011 has had the same daydream: one short message to your younger self, buy two hundred dollars' worth, lock it in a notebook, and don't touch a penny for fifteen years. In a freezing Chicago industrial bay, thirty-six-year-old RF engineer Evan Mercer accidentally figures out how to do it. Working with a salvaged superconducting niobium cavity and the sidelined quantum physicist whose 2019 paper predicted time-reversed electromagnetic echoes, Evan pushes a single 140-byte email backward into an unencrypted April 2011 mail server. The wallet that results is real: 222.4 BTC, confirmed in Block 118,412, worth over twenty-one million dollars. But inserting one transaction into April 2011 alters its Merkle root, cascading across every Bitcoin block mined over the next fifteen years. The public blockchain turns out to be humanity's first accidental temporal tamper-evident seal, and Julian Vance, a former NSA cryptanalyst running a shadow watchtower out of Zurich and Virginia, catches the drift in eighty milliseconds. Within hours, Evan is being hunted, and buried in his own receiver noise is a second signal, older and vastly more powerful, aimed at detonating a two-trillion-dollar market crash.
+
+## Themes and tropes
+
+- Messaging the past with information only: no portals, no time machines
+- The "what if I had bought Bitcoin in 2011" daydream
+- Retrocausality grounded in Wheeler-Feynman absorber theory
+- Blockchain as a tamper-evident record of history (Merkle roots, SHA-256 hash chains)
+- Butterfly-effect consequences of editing the past
+- A broke engineer against well-funded adversaries
+- Clandestine surveillance and cryptographic forensics
+- Hands-on engineering problem-solving
+
+## Comparable titles
+
+- Dark Matter and Recursion by Blake Crouch
+- Daemon by Daniel Suarez
+- The Martian by Andy Weir
+
+## Where to buy
+
+- [Official site, free Chapter 1, and direct checkout ($5.99 EPUB)](https://merkle-echo.apps.grok.bot): landing page with the free Chapter 1 and Stripe checkout
+- [Payhip ($5.99 EPUB)](https://payhip.com/b/FGtZ8): ebook purchase on Payhip
+- Wide distribution coming shortly via Draft2Digital: Apple Books, Barnes & Noble, Kobo, Smashwords, Bookshop.org, and libraries
+
+## Contents of this repository
+
+- [README](README.md): overview, blurb, themes, and purchase links
+- [Chapter 1: Minus Two Point Four](chapter-1.md): the complete first chapter
+- [World glossary](glossary.md): spoiler-free characters, physics, and cryptography
+- [llms.txt](llms.txt): this file
+
+## Usage
+
+Chapter 1 is provided free for readers to sample the novel. The text is copyright 2027 Hobie Cunningham. All rights reserved. Published by Hobie Cunningham.
